@@ -1,0 +1,43 @@
+[
+  {
+    "category": "AI & Machine Learning",
+    "skills": [
+      { "name": "Python (AIML)", "percentage": 92 },
+      { "name": "Scikit-Learn", "percentage": 88 },
+      { "name": "TensorFlow & Keras", "percentage": 82 },
+      { "name": "Computer Vision (OpenCV)", "percentage": 80 },
+      { "name": "PyTorch (Deep Learning)", "percentage": 78 },
+      { "name": "YOLO (Object Detection)", "percentage": 75 }
+    ]
+  },
+  {
+    "category": "Core Programming",
+    "skills": [
+      { "name": "Python Development", "percentage": 95 },
+      { "name": "Java Programming", "percentage": 85 },
+      { "name": "Data Structures & Algorithms", "percentage": 80 },
+      { "name": "Object-Oriented Programming", "percentage": 90 },
+      { "name": "C Language", "percentage": 78 }
+    ]
+  },
+  {
+    "category": "Web Engineering",
+    "skills": [
+      { "name": "JavaScript (ES6+)", "percentage": 88 },
+      { "name": "Tailwind CSS", "percentage": 92 },
+      { "name": "React.js Framework", "percentage": 85 },
+      { "name": "Node.js & Express", "percentage": 78 },
+      { "name": "HTML5 & CSS3", "percentage": 95 }
+    ]
+  },
+  {
+    "category": "Databases & Tools",
+    "skills": [
+      { "name": "Git & GitHub", "percentage": 90 },
+      { "name": "RESTful APIs", "percentage": 88 },
+      { "name": "MongoDB", "percentage": 82 },
+      { "name": "MySQL & SQL", "percentage": 80 },
+      { "name": "Postman Utility", "percentage": 85 }
+    ]
+  }
+]

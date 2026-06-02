@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ach-1",
+    "title": "Winner - Smart India Hackathon (SIH) Internal Round",
+    "description": "Led a team of 6 to secure 1st place in the college-level screening of Smart India Hackathon 2025. Conceptualized and prototyped an AI system to identify road potholes using smartphone accelerometer telemetry.",
+    "date": "October 2025",
+    "category": "Hackathon",
+    "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "ach-2",
+    "title": "Runner-up - Narsimha Reddy TechFest 2026",
+    "description": "Awarded 2nd Prize in the paper presentation contest. Delivered research insights on the applications of Generative Adversarial Networks (GANs) in synthetic medical imaging.",
+    "date": "March 2026",
+    "category": "Academic",
+    "imageUrl": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "ach-3",
+    "title": "Top 50 - National Coding Challenge",
+    "description": "Ranked in the top 50 participants nationwide among 5,000+ competitors in an algorithmic programming contest, solving 5/6 advanced data structures and algorithms challenges.",
+    "date": "January 2026",
+    "category": "Coding Contest",
+    "imageUrl": "https://images.unsplash.com/photo-1618401471353-b98aedd07871?auto=format&fit=crop&w=800&q=80"
+  }
+]

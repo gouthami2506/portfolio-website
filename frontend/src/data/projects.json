@@ -1,0 +1,32 @@
+[
+  {
+    "id": "proj-1",
+    "title": "Crop Disease Detection using Deep Learning",
+    "description": "Developed a convolutional neural network (CNN) model to identify and classify diseases in plant leaves. Integrated into a responsive React web dashboard for farmers to upload leaf photos and receive rapid diagnoses and remedies.",
+    "technologies": ["React.js", "Python", "TensorFlow", "Keras", "Tailwind CSS", "Flask"],
+    "githubLink": "https://github.com/gouthami-macharla/crop-disease-detection",
+    "liveLink": "https://crop-detect-gouthami.vercel.app",
+    "imageUrl": "https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&w=800&q=80",
+    "order": 1
+  },
+  {
+    "id": "proj-2",
+    "title": "Intelligent AI Traffic Management System",
+    "description": "An AI-powered system designed to analyze live traffic camera streams, count vehicles in real-time using YOLOv8, and dynamically adjust traffic light durations to reduce city congestion. Features a visual dashboard showcasing vehicle density analytics.",
+    "technologies": ["Python", "YOLOv8", "OpenCV", "React.js", "Node.js", "Express", "MongoDB"],
+    "githubLink": "https://github.com/gouthami-macharla/ai-traffic-management",
+    "liveLink": "",
+    "imageUrl": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=800&q=80",
+    "order": 2
+  },
+  {
+    "id": "proj-3",
+    "title": "Sentiment Analysis for Product Reviews",
+    "description": "Built a natural language processing (NLP) model using BERT to classify e-commerce user reviews into positive, neutral, and negative. Features an intuitive dashboard presenting semantic score distributions, keyword clouds, and trend analysis charts.",
+    "technologies": ["React.js", "Python", "HuggingFace", "PyTorch", "Tailwind CSS", "FastAPI"],
+    "githubLink": "https://github.com/gouthami-macharla/sentiment-analyzer",
+    "liveLink": "https://sentiment-bert-gouthami.vercel.app",
+    "imageUrl": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80",
+    "order": 3
+  }
+]

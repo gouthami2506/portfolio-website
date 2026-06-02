@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cert-1",
+    "name": "Supervised Machine Learning: Regression and Classification",
+    "issuer": "DeepLearning.AI & Stanford University (Coursera)",
+    "issueDate": "December 2025",
+    "credentialId": "COURSERA-ML-REG-101",
+    "credentialUrl": "https://coursera.org/verify/supervised-ml-gouthami",
+    "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "cert-2",
+    "name": "Neural Networks and Deep Learning",
+    "issuer": "DeepLearning.AI (Coursera)",
+    "issueDate": "February 2026",
+    "credentialId": "COURSERA-DL-NN-202",
+    "credentialUrl": "https://coursera.org/verify/deeplearning-nn-gouthami",
+    "imageUrl": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "cert-3",
+    "name": "Python for Data Science and AI",
+    "issuer": "IBM (Coursera)",
+    "issueDate": "August 2025",
+    "credentialId": "IBM-PY-DS-303",
+    "credentialUrl": "https://coursera.org/verify/ibm-python-gouthami",
+    "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80"
+  }
+]
